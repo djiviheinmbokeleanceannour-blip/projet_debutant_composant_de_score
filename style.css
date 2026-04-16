@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(218, 235, 250);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    min-height: 100vh;
+}
+.conteneur{
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    width: 500px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+}
+.avec_couleur{
+    height: 500px;
+    width: 260px;
+    background-color: rgb(62, 62, 228);
+    border-radius: 20px;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    font-size: 15px;
+}
+.sans_couleur{
+    height: 500px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.ombre_rond{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(50, 50, 225);
+    border-radius: 50%;
+    margin-top:50px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.class1{
+    height: 40px;
+    width: 200px;
+    background-color: rgb(255, 244, 240);
+    border-radius: 10px;
+    margin-left:15px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding: 10px;
+    color:  rgb(255, 68, 0);
+     display: flex;
+    justify-content: space-between;
+}
+.class2{
+    height: 40px;
+    width: 200px;
+    background-color: rgb(254, 242, 219);
+    margin-left:15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    color:  rgb(255, 166, 0);
+    display: flex;
+    justify-content: space-between;
+}
+.class3{
+    height: 40px;
+    width: 200px;
+    background-color: rgb(235, 255, 235);
+    margin-left:15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    color: rgb(2, 156, 2);
+    display: flex;
+    justify-content: space-between;
+}
+.class4{
+    height: 40px;
+    width: 200px;
+    background-color: rgb(243, 243, 254);
+    margin-left:15px;
+    margin-bottom: 70px;
+    border-radius: 10px;
+    padding: 10px;
+    color: rgb(2, 2, 139);
+    display: flex;
+    justify-content: space-between;
+}
+.class5{
+    height: 40px;
+    width: 200px;
+    background-color: rgb(4, 4, 88);
+    margin-left:15px;
+    border-radius: 20px;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.classa{
+    margin-top: 20px;
+    text-align: center;
+}
+.degre{
+    color:rgb(0, 0, 0);
+    font-weight: bold;
+}
+.degre span{
+    color: rgb(155, 149, 149);
+}
